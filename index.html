@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowUp – Smart Skincare</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Custom Floating Animation -->
+  <style>
+    @keyframes floatImage {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+
+    .float-slow {
+      animation: floatImage 5s ease-in-out infinite;
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800 scroll-smooth bg-blue-50">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-white shadow-md z-50">
+    <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">GlowUp</h1>
+      <ul class="hidden md:flex space-x-6 text-gray-700 font-medium">
+        <li><a href="#home" class="hover:text-blue-500 transition">Home</a></li>
+        <li><a href="#features" class="hover:text-blue-500 transition">Features</a></li>
+        <li><a href="#pricing" class="hover:text-blue-500 transition">Pricing</a></li>
+        <li><a href="#testimonials" class="hover:text-blue-500 transition">Reviews</a></li>
+      </ul>
+      <a href="#signup" class="md:inline-block hidden bg-gradient-to-r from-blue-500 to-blue-700 text-white px-5 py-2 rounded-full hover:scale-105 transition-transform">Get Started</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center pt-24">
+    <div class="container mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div data-aos="fade-right">
+        <h2 class="text-4xl font-extrabold mb-4 text-blue-700">Smart Skincare Made Easy</h2>
+        <p class="mb-6 text-lg text-gray-600">GlowUp is your AI-powered skin consultant. Track, analyze and glow smarter every day.</p>
+        <a href="#signup" class="inline-block bg-gradient-to-r from-blue-500 to-blue-700 text-white px-6 py-3 rounded-full hover:scale-105 transition-transform">Try Now</a>
+      </div>
+      <div data-aos="zoom-in" class="flex justify-center">
+        <img 
+          src="assets/Brand Products.webp" 
+          alt="GlowUp Skincare" 
+          class="w-full max-w-md md:max-w-full rounded-[2rem] border-4 border-white shadow-2xl ring-4 ring-blue-200 transition-transform duration-700 ease-in-out hover:brightness-105 hover:scale-105 float-slow"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 bg-white">
+    <div class="container mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-12 text-blue-600" data-aos="fade-up">Core Features</h3>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div data-aos="zoom-in" class="bg-blue-50 p-6 rounded-xl hover:shadow-2xl transition hover:scale-105">
+          <img 
+            src="assets/skin analysis.jpeg" 
+            alt="AI Skin Analysis" 
+            class="w-20 h-20 mx-auto mb-4 rounded-full shadow-lg ring-4 ring-blue-300 p-2 bg-white transition-transform hover:scale-110 duration-300"
+          />
+          <h4 class="text-xl font-semibold mb-2">AI Skin Analysis</h4>
+          <p class="text-gray-600">Scan and track your skin health using advanced AI.</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="200" class="bg-blue-50 p-6 rounded-xl hover:shadow-2xl transition hover:scale-105">
+          <img 
+            src="assets/Personalized Image.jpg" 
+            alt="Daily Routine" 
+            class="w-20 h-20 mx-auto mb-4 rounded-full shadow-lg ring-4 ring-blue-300 p-2 bg-white transition-transform hover:scale-110 duration-300"
+          />
+          <h4 class="text-xl font-semibold mb-2">Personalized Routine</h4>
+          <p class="text-gray-600">Get daily recommendations tailored to your skin type.</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="400" class="bg-blue-50 p-6 rounded-xl hover:shadow-2xl transition hover:scale-105">
+          <img 
+            src="assets/Progress Tracker.png" 
+            alt="Progress Tracker" 
+            class="w-20 h-20 mx-auto mb-4 rounded-full shadow-lg ring-4 ring-blue-300 p-2 bg-white transition-transform hover:scale-110 duration-300"
+          />
+          <h4 class="text-xl font-semibold mb-2">Progress Tracker</h4>
+          <p class="text-gray-600">Visualize your glow journey over weeks or months.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-20 bg-blue-100">
+    <div class="container mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-12 text-blue-700" data-aos="fade-up">Simple Pricing</h3>
+      <div class="grid md:grid-cols-2 gap-10">
+        <div data-aos="flip-left" class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition hover:scale-105">
+          <h4 class="text-2xl font-bold mb-4">Free Plan</h4>
+          <p class="text-gray-600 mb-6">Basic features for skincare tracking.</p>
+          <p class="text-3xl font-bold text-blue-600 mb-6">$0/month</p>
+          <a href="#" class="bg-blue-500 text-white px-6 py-3 rounded-full hover:bg-blue-600 transition">Start Free</a>
+        </div>
+        <div data-aos="flip-right" class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition hover:scale-105">
+          <h4 class="text-2xl font-bold mb-4">Pro Plan</h4>
+          <p class="text-gray-600 mb-6">All features + priority support.</p>
+          <p class="text-3xl font-bold text-blue-600 mb-6">$9.99/month</p>
+          <a href="#" class="bg-blue-500 text-white px-6 py-3 rounded-full hover:bg-blue-600 transition">Go Pro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-20 bg-white">
+    <div class="container mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-12 text-blue-600" data-aos="fade-up">What Users Say</h3>
+      <div class="grid md:grid-cols-2 gap-10">
+        <div data-aos="fade-right" class="p-6 bg-blue-50 rounded-xl shadow hover:shadow-xl transition hover:scale-105">
+          <p class="text-lg italic mb-4">"GlowUp changed my skincare routine forever! Super easy to use."</p>
+          <h5 class="font-bold">– Areej Fatima</h5>
+        </div>
+        <div data-aos="fade-left" class="p-6 bg-blue-50 rounded-xl shadow hover:shadow-xl transition hover:scale-105">
+          <p class="text-lg italic mb-4">"Love the tracking feature. My skin has improved so much in 3 weeks!"</p>
+          <h5 class="font-bold">– Nuvaira Wajid</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Signup CTA -->
+  <footer id="signup" class="bg-blue-600 text-white py-10 text-center">
+    <h3 class="text-2xl font-bold mb-4">Ready to Glow Up?</h3>
+    <p class="mb-6">Join thousands using smart skincare today.</p>
+    <a href="#" class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-blue-100 transition">Get Started</a>
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+</body>
+</html>
